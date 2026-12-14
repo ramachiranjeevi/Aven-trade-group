@@ -3,80 +3,113 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Products | Chillies, Bananas &amp; Shrimp | Aven Trade Group</title>
-  <meta name="description" content="Browse Aven Trade Group's products: chillies (mirchi), bananas and shrimp, in eco-friendly packaging." />
+  <title>Produce | Chillies, Bananas &amp; Shrimp | Aven Trade Group</title>
+  <meta name="description" content="Chillies (mirchi), bananas and shrimp from Aven Trade Group, packed in MagicFresh packaging for Europe and the GCC." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>MagicFresh packaging <b>✦</b> Biodegradable <b>✦</b> Eco-friendly <b>✦</b> Proprietary <b>✦</b> Europe <b>✦</b> GCC</span>
+    <span>MagicFresh packaging <b>✦</b> Biodegradable <b>✦</b> Eco-friendly <b>✦</b> Proprietary <b>✦</b> Europe <b>✦</b> GCC</span>
+  </div>
+</div>
+
 <header class="site-header">
-  <div class="container">
-    <a href="index.html" class="brand">Aven <span>Trade</span> Group</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  <div class="wrap">
+    <a href="index.html" class="wordmark"><i></i>Aven Trade Group</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html" class="active">Products</a>
-      <a href="packaging.html">Packaging</a>
+      <a href="products.html" class="active">Produce</a>
+      <a href="packaging.html">MagicFresh</a>
+      <a href="markets.html">Markets</a>
       <a href="about.html">About</a>
-      <a href="contact.html" class="btn btn-warm btn-small">Request a Quote</a>
+      <a href="contact.html" class="pill">Request a quote</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="page-hero">
-    <div class="container">
-      <p class="eyebrow">Catalog</p>
-      <h1>Our products</h1>
-      <p class="lead">Fresh produce and seafood available for trade. Contact us for availability and quotes.</p>
+  <div class="page-top">
+    <div class="wrap">
+      <p class="label"><b>02</b>&nbsp;&nbsp;Produce</p>
+      <h1>Three lines. <em>Fresh</em> every order.</h1>
+      <p class="lead">Chillies, bananas and shrimp, traded for buyers in Europe and the GCC and packed in MagicFresh.</p>
     </div>
-  </section>
+  </div>
 
-  <section style="padding-top:28px">
-    <div class="container grid grid-3">
-
-      <article class="card">
-        <div class="photo-slot card-img">Chillies photo goes here</div>
-        <div class="card-body">
-          <h3>Chillies / Mirchi</h3>
-          <p class="muted">Fresh red and green chillies, selected for colour, heat and freshness.</p>
-          <p class="packaging">Packaging: [unit size, e.g. bag or carton weight]</p>
-          <a href="contact.html?product=Chillies%20%2F%20Mirchi" class="btn btn-warm">Request a Quote</a>
+  <div class="wrap">
+    <article class="product" id="chillies">
+      <div class="art"><img src="images/chilli.svg" alt="Fresh red chilli illustration" /></div>
+      <div>
+        <p class="label"><b>01</b>&nbsp;&nbsp;Chillies / Mirchi</p>
+        <h2>Red and green chillies</h2>
+        <p class="lead" style="margin-top:0">Chillies selected for colour, heat and freshness, handled with care from source to shipment.</p>
+        <div class="spec">
+          <div><span>Pack</span><span>[Unit size, e.g. bag or carton weight]</span></div>
+          <div><span>Markets</span><span>Europe, GCC</span></div>
+          <div><span>Packaging</span><span>MagicFresh</span></div>
         </div>
-      </article>
+        <p style="margin-top:32px"><a href="contact.html?product=Chillies%20%2F%20Mirchi" class="btn btn-solid">Request a quote <span class="arrow">&rarr;</span></a></p>
+      </div>
+    </article>
 
-      <article class="card">
-        <div class="photo-slot card-img">Banana photo goes here</div>
-        <div class="card-body">
-          <h3>Bananas</h3>
-          <p class="muted">Fresh bananas, carefully graded and packed for wholesale and retail buyers.</p>
-          <p class="packaging">Packaging: [carton weight]</p>
-          <a href="contact.html?product=Bananas" class="btn btn-warm">Request a Quote</a>
+    <article class="product flip" id="bananas">
+      <div class="art"><img src="images/banana.svg" alt="Banana illustration" /></div>
+      <div>
+        <p class="label"><b>02</b>&nbsp;&nbsp;Bananas</p>
+        <h2>Fresh bananas, graded</h2>
+        <p class="lead" style="margin-top:0">Bananas graded and packed to arrive in good condition for wholesale and retail buyers.</p>
+        <div class="spec">
+          <div><span>Pack</span><span>[Carton weight]</span></div>
+          <div><span>Markets</span><span>Europe, GCC</span></div>
+          <div><span>Packaging</span><span>MagicFresh</span></div>
         </div>
-      </article>
+        <p style="margin-top:32px"><a href="contact.html?product=Bananas" class="btn btn-solid">Request a quote <span class="arrow">&rarr;</span></a></p>
+      </div>
+    </article>
 
-      <article class="card">
-        <div class="photo-slot card-img">Shrimp photo goes here</div>
-        <div class="card-body">
-          <h3>Shrimp</h3>
-          <p class="muted">Seafood handled with attention to cold-chain care, in sizes to suit your market.</p>
-          <p class="packaging">Packaging: [size count and box weight]</p>
-          <a href="contact.html?product=Shrimp" class="btn btn-warm">Request a Quote</a>
+    <article class="product" id="shrimp">
+      <div class="art"><img src="images/shrimp.svg" alt="Shrimp illustration" /></div>
+      <div>
+        <p class="label"><b>03</b>&nbsp;&nbsp;Shrimp</p>
+        <h2>Seafood, kept cold</h2>
+        <p class="lead" style="margin-top:0">Shrimp handled with cold-chain care, in sizes to suit your market.</p>
+        <div class="spec">
+          <div><span>Pack</span><span>[Size count and box weight]</span></div>
+          <div><span>Markets</span><span>Europe, GCC</span></div>
+          <div><span>Packaging</span><span>MagicFresh</span></div>
         </div>
-      </article>
-
-    </div>
-  </section>
+        <p style="margin-top:32px"><a href="contact.html?product=Shrimp" class="btn btn-solid">Request a quote <span class="arrow">&rarr;</span></a></p>
+      </div>
+    </article>
+  </div>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <strong>Aven Trade Group</strong>
-    <span>&copy; 2026 Aven Trade Group &middot; aventradegroup.com. All rights reserved.</span>
+  <div class="wrap footer-grid">
+    <div>
+      <a href="index.html" class="wordmark"><i></i>Aven Trade Group</a>
+      <p style="margin-top:18px;max-width:40ch">Fresh chillies, bananas and shrimp, packed in MagicFresh biodegradable packaging.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="products.html">Produce</a>
+      <a href="packaging.html">MagicFresh</a>
+      <a href="markets.html">Markets</a>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="contact.html">Request a quote</a>
+      <a href="contact.html">Email and phone</a>
+    </div>
   </div>
+  <div class="wrap fine">© 2026 Aven Trade Group · aventradegroup.com · All rights reserved.</div>
 </footer>
 
 <script src="script.js"></script>

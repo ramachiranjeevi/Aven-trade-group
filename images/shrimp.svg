@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Shrimp illustration">
+  <rect width="400" height="300" fill="#f4f1e8"/>
+  <path d="M258 74 C176 36 88 88 110 160 C126 212 204 232 236 190" fill="none" stroke="#e8745a" stroke-width="48" stroke-linecap="round"/>
+  <path d="M258 74 C176 36 88 88 110 160 C126 212 204 232 236 190" fill="none" stroke="#ffb19a" stroke-width="14" stroke-linecap="round" stroke-dasharray="2 26" opacity=".8"/>
+  <path d="M236 190 C250 206 270 214 286 206 C280 226 258 238 236 230 C222 226 218 206 236 190 Z" fill="#e8745a"/>
+  <path d="M262 62 C294 40 326 36 352 46" fill="none" stroke="#b44b33" stroke-width="3" stroke-linecap="round"/>
+  <path d="M264 70 C300 62 332 72 350 96" fill="none" stroke="#b44b33" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="264" cy="66" r="6" fill="#1d1d1d"/>
+  <circle cx="266" cy="64" r="2" fill="#ffffff"/>
+</svg>

@@ -1,14 +1,14 @@
 // Mobile menu
-const toggle = document.querySelector('.nav-toggle');
+const menuBtn = document.querySelector('.menu-btn');
 const nav = document.getElementById('nav');
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
+if (menuBtn && nav) {
+  menuBtn.addEventListener('click', () => {
     const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-expanded', String(open));
   });
 }
 
-// Pre-select a product when arriving from a product card (contact.html?product=Bananas)
+// Pre-select a product when arriving from a product link (contact.html?product=Bananas)
 const params = new URLSearchParams(window.location.search);
 const productSelect = document.getElementById('product');
 if (productSelect && params.get('product')) {
@@ -26,6 +26,10 @@ if (form) {
   form.addEventListener('submit', (event) => {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(form).entries());
+
+    // Honeypot: a hidden field real visitors never fill in
+    if (data.website) return;
+
     const errors = {
       name: data.name.trim() ? '' : 'Please enter your name',
       email: emailPattern.test(data.email.trim()) ? '' : 'Please enter a valid email',
@@ -43,6 +47,7 @@ if (form) {
       `Email: ${data.email}`,
       `Phone: ${data.phone || '-'}`,
       `Product: ${data.product}`,
+      `Destination: ${data.market || '-'}`,
       `Quantity: ${data.quantity || '-'}`,
       '',
       data.message || '',

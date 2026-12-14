@@ -3,71 +3,105 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Packaging | Aven Trade Group</title>
-  <meta name="description" content="Aven Trade Group's biodegradable, eco-friendly packaging, designed for fresh produce and seafood." />
+  <title>MagicFresh Packaging | Aven Trade Group</title>
+  <meta name="description" content="MagicFresh: Aven Trade Group's biodegradable, eco-friendly packaging for fresh produce and seafood." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>MagicFresh packaging <b>✦</b> Biodegradable <b>✦</b> Eco-friendly <b>✦</b> Proprietary <b>✦</b> Europe <b>✦</b> GCC</span>
+    <span>MagicFresh packaging <b>✦</b> Biodegradable <b>✦</b> Eco-friendly <b>✦</b> Proprietary <b>✦</b> Europe <b>✦</b> GCC</span>
+  </div>
+</div>
+
 <header class="site-header">
-  <div class="container">
-    <a href="index.html" class="brand">Aven <span>Trade</span> Group</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  <div class="wrap">
+    <a href="index.html" class="wordmark"><i></i>Aven Trade Group</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav class="nav" id="nav">
-      <a href="index.html">Home</a>
-      <a href="products.html">Products</a>
-      <a href="packaging.html" class="active">Packaging</a>
+      <a href="products.html">Produce</a>
+      <a href="packaging.html" class="active">MagicFresh</a>
+      <a href="markets.html">Markets</a>
       <a href="about.html">About</a>
-      <a href="contact.html" class="btn btn-warm btn-small">Request a Quote</a>
+      <a href="contact.html" class="pill">Request a quote</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <section class="page-hero">
-    <div class="container">
-      <p class="eyebrow">Our packaging</p>
-      <h1>Biodegradable and eco-friendly, made for fresh goods</h1>
-      <p class="lead">Our packaging is biodegradable and eco-friendly. It is proprietary to Aven Trade Group, designed in-house for fresh produce and seafood.</p>
+  <div class="page-top">
+    <div class="wrap">
+      <p class="label"><b>03</b>&nbsp;&nbsp;MagicFresh</p>
+      <h1>Packaging that <em>leaves less</em> behind.</h1>
+      <p class="lead">MagicFresh is our own biodegradable, eco-friendly packaging for fresh produce and seafood. It is proprietary to Aven Trade Group.</p>
     </div>
-  </section>
+  </div>
 
-  <section style="padding-top:28px">
-    <div class="container grid grid-3">
-      <div class="card reasons"><div class="card-body"><h3>Biodegradable</h3><p class="muted">Designed to break down naturally after use, rather than staying in the environment.</p></div></div>
-      <div class="card reasons"><div class="card-body"><h3>Eco-friendly</h3><p class="muted">Built to reduce waste across the supply chain, from packing to delivery.</p></div></div>
-      <div class="card reasons"><div class="card-body"><h3>Made for produce &amp; seafood</h3><p class="muted">Designed to protect fresh chillies, bananas and shrimp in transit.</p></div></div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="container">
-      <p class="eyebrow">Photos</p>
-      <h2>Our packaging in use</h2>
-      <div class="grid grid-2" style="margin-top:24px">
-        <div class="photo-slot card-img" style="border-radius:12px;min-height:260px">Packaging photo goes here</div>
-        <div class="photo-slot card-img" style="border-radius:12px;min-height:260px">Packaging photo goes here</div>
+  <section style="padding-top:72px">
+    <div class="wrap">
+      <div class="pack-grid" style="border-top:2px solid var(--ink);margin-top:0">
+        <div class="pack-item" style="border-color:var(--line);grid-template-columns:140px 1fr;background:transparent">
+          <span class="n" style="color:var(--chilli)">01</span>
+          <div><h3>Biodegradable</h3><p style="color:var(--ink-soft)">Designed to break down naturally after use, instead of staying in the environment.</p></div>
+        </div>
+        <div class="pack-item" style="border-color:var(--line);grid-template-columns:140px 1fr">
+          <span class="n" style="color:var(--chilli)">02</span>
+          <div><h3>Eco-friendly</h3><p style="color:var(--ink-soft)">Built to cut waste across the supply chain, from packing to delivery.</p></div>
+        </div>
+        <div class="pack-item" style="border-color:var(--line);grid-template-columns:140px 1fr">
+          <span class="n" style="color:var(--chilli)">03</span>
+          <div><h3>Made for fresh goods</h3><p style="color:var(--ink-soft)">Designed to protect chillies, bananas and shrimp on the way to Europe and the GCC.</p></div>
+        </div>
+        <div class="pack-item" style="border-color:var(--line);grid-template-columns:140px 1fr">
+          <span class="n" style="color:var(--chilli)">04</span>
+          <div><h3>Proprietary</h3><p style="color:var(--ink-soft)">Designed in-house by Aven Trade Group.</p></div>
+        </div>
       </div>
     </div>
   </section>
 
+  <section class="band-dark">
+    <div class="wrap">
+      <p class="label"><b>&nbsp;</b>Details</p>
+      <h2 style="margin-top:18px">The full MagicFresh <em>specification</em></h2>
+      <p class="lead" style="color:#c9d4cd">Materials, sizes, and performance details will be published here.</p>
+      <span class="soon">Coming soon</span>
+    </div>
+  </section>
+
   <section>
-    <div class="container">
-      <h2>Interested in our packaging?</h2>
-      <p class="lead">Tell us about your market and we will discuss packaging options and quantities with you.</p>
-      <p style="margin-top:24px"><a href="contact.html" class="btn btn-warm">Request a Quote</a></p>
+    <div class="wrap split" style="align-items:center">
+      <p class="quote-block">Looking for packaging that suits your market?</p>
+      <div style="justify-self:end"><a href="contact.html" class="btn btn-solid">Request a quote <span class="arrow">&rarr;</span></a></div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
-    <strong>Aven Trade Group</strong>
-    <span>&copy; 2026 Aven Trade Group &middot; aventradegroup.com. All rights reserved.</span>
+  <div class="wrap footer-grid">
+    <div>
+      <a href="index.html" class="wordmark"><i></i>Aven Trade Group</a>
+      <p style="margin-top:18px;max-width:40ch">Fresh chillies, bananas and shrimp, packed in MagicFresh biodegradable packaging.</p>
+    </div>
+    <div>
+      <h4>Explore</h4>
+      <a href="products.html">Produce</a>
+      <a href="packaging.html">MagicFresh</a>
+      <a href="markets.html">Markets</a>
+      <a href="about.html">About</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="contact.html">Request a quote</a>
+      <a href="contact.html">Email and phone</a>
+    </div>
   </div>
+  <div class="wrap fine">© 2026 Aven Trade Group · aventradegroup.com · All rights reserved.</div>
 </footer>
 
 <script src="script.js"></script>
